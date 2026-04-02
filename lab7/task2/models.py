@@ -14,9 +14,6 @@ class Animal:
         return f"{self.name} ({self.age} years old, {self.color})"
 
 
-
-
-
 class Dog(Animal):
     def __init__(self, name, age, color, breed):
         super().__init__(name, age, color)
